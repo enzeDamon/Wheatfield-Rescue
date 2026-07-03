@@ -1,0 +1,20 @@
+version: 1
+directory: "渲染"
+purpose: "记录本目录中放入上下文的 Markdown 文件、内容摘要和分类。"
+
+categories:
+  - "场景渲染"
+  - "材质色彩"
+  - "相机视角"
+  - "小地图"
+  - "特效反馈"
+
+# 登记格式示例：
+# files:
+#   - path: "example.md"
+#     category: "场景渲染"
+#     summary: "这份文档提供了某个渲染模块的关键上下文。"
+#     tags: ["render", "prototype"]
+#     status: "active"
+#     updated: "2026-07-03"
+files: []

@@ -1,0 +1,9 @@
+.godot/
+.import/
+*.tmp
+*.translation
+*.exe
+builds/
+
+# Local Godot source/build tree. Keep it on disk, but do not commit it with the game.
+engine_build/godot-src/

@@ -1,0 +1,20 @@
+version: 1
+directory: "玩法"
+purpose: "记录本目录中放入上下文的 Markdown 文件、内容摘要和分类。"
+
+categories:
+  - "核心循环"
+  - "操作机制"
+  - "胜负目标"
+  - "计分结算"
+  - "难度节奏"
+
+# 登记格式示例：
+# files:
+#   - path: "example.md"
+#     category: "核心循环"
+#     summary: "这份文档提供了某个玩法循环的关键上下文。"
+#     tags: ["loop", "prototype"]
+#     status: "active"
+#     updated: "2026-07-03"
+files: []

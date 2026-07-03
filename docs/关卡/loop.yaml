@@ -1,0 +1,20 @@
+version: 1
+directory: "关卡"
+purpose: "记录本目录中放入上下文的 Markdown 文件、内容摘要和分类。"
+
+categories:
+  - "关卡布局"
+  - "火点配置"
+  - "目标条件"
+  - "流程推进"
+  - "数值调优"
+
+# 登记格式示例：
+# files:
+#   - path: "example.md"
+#     category: "关卡布局"
+#     summary: "这份文档提供了某个关卡设计的关键上下文。"
+#     tags: ["level", "layout"]
+#     status: "active"
+#     updated: "2026-07-03"
+files: []

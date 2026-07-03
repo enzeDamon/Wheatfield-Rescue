@@ -1,0 +1,42 @@
+version: 1
+scope: "game"
+name: "拖拉机救火小游戏整体迭代 Loop"
+purpose: "记录游戏整体迭代目标、上下文文档、跨目录分类和每一轮 loop 的结果。"
+
+sub_loops:
+  - category: "玩法"
+    path: "玩法/loop.yaml"
+    description: "玩法机制、核心循环、胜负目标和节奏。"
+  - category: "渲染"
+    path: "渲染/loop.yaml"
+    description: "场景渲染、材质、相机、小地图和特效反馈。"
+  - category: "表现"
+    path: "表现/loop.yaml"
+    description: "HUD、输入、状态流转、玩家反馈和音效提示。"
+  - category: "关卡"
+    path: "关卡/loop.yaml"
+    description: "关卡布局、火点配置、目标条件和数值调优。"
+  - category: "建模"
+    path: "建模/loop.yaml"
+    description: "拖拉机、农场道具、地形、建筑和性能相关资产。"
+
+context_files:
+  - path: "gameplay-design.md"
+    category: "玩法"
+    summary: "当前游戏的总体玩法需求和核心体验文档。"
+    status: "active"
+
+# 迭代登记格式示例：
+# iterations:
+#   - id: "loop-001"
+#     date: "2026-07-03"
+#     goal: "验证核心救火循环是否紧张但可控。"
+#     context:
+#       - "玩法/example.md"
+#       - "关卡/example.md"
+#     decisions:
+#       - "优先实现固定关卡，不先做随机生成。"
+#     outputs:
+#       - "src/presentation/main_game.gd"
+#     status: "planned"
+iterations: []
